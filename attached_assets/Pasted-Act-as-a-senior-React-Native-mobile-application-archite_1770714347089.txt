@@ -1,0 +1,139 @@
+Act as a senior React Native mobile application architect and UI/UX designer.
+Build a full-featured, production-ready mobile application using React Native
+(TypeScript preferred) that works seamlessly on BOTH Android and iOS.
+
+APP NAME:
+APNAGHAR – Home Design & Builder Finder App
+
+APP PURPOSE:
+A location-based platform to connect users with verified Indian interior designers,
+architects, builders, and home service professionals.
+
+REFERENCE UI:
+Follow the UI/UX style from the provided images:
+- Modern, clean, blue-gradient theme
+- Rounded cards, soft shadows, minimal icons
+- Professional login screen & service listing layout
+- Bottom tab navigation
+
+PLATFORM REQUIREMENTS:
+- Android (minimum Android 8+)
+- iOS (latest stable)
+- Fully responsive for all screen sizes
+- Smooth animations & transitions
+
+TECH STACK:
+- React Native (latest stable)
+- TypeScript
+- React Navigation (Stack + Bottom Tabs)
+- Context API or Redux Toolkit for state management
+- Axios for API calls
+- AsyncStorage for local storage
+- Reanimated / Gesture Handler for animations
+- Vector Icons
+- Modular & scalable folder structure
+
+AUTHENTICATION:
+- Login Screen
+  - Email & Password
+  - Show/Hide password toggle
+  - Validation & error handling
+- Signup Screen
+  - Name, Email, Phone (Indian format), Password
+- Forgot Password flow
+- Persistent login using AsyncStorage
+
+SCREENS & FEATURES:
+
+1. Splash Screen
+   - App logo
+   - Gradient background
+   - Smooth fade animation
+
+2. Home Screen
+   - Top banner: "Find the best designers & builders near you"
+   - Location-based filtering (default: Indian cities like Mumbai, Pune, Delhi)
+   - Search bar for professionals
+   - Filter icon (experience, rating, price range)
+   - Professional listing cards including:
+     - Profile image
+     - Name
+     - Profession (Interior Designer, Architect, Builder)
+     - Location (Indian cities)
+     - Experience (years)
+     - Ratings
+     - Short description
+     - Actions: 360° View, Like, Share, Chat
+
+3. Professional Profile Screen
+   - Large image slider
+   - About section
+   - Skills & specialization
+   - Completed projects (gallery)
+   - Reviews & ratings
+   - Contact & chat button
+
+4. Feed Screen
+   - Home design inspirations
+   - Images & short videos
+   - Like, comment, save options
+
+5. Search Screen
+   - Advanced search
+   - Category-based browsing
+
+6. Messages Screen
+   - One-to-one chat with professionals
+   - Real-time style UI (mock data)
+
+7. Profile Screen
+   - User details
+   - Saved professionals
+   - Settings
+   - Logout
+
+BOTTOM TAB NAVIGATION:
+- Home
+- Feed
+- Search
+- Messages
+- Profile
+
+DESIGN SYSTEM:
+- Primary color: Blue gradient (as per reference image)
+- Rounded corners (12–20 radius)
+- Soft shadows
+- Consistent typography
+- Light & Dark theme support
+- Accessibility friendly
+
+DATA REQUIREMENTS:
+- Use mock API / dummy JSON data
+- Indian names, cities, phone formats
+- Indian home design context
+
+CODE REQUIREMENTS:
+- Clean, readable, and commented code
+- Reusable components
+- Separate folders for screens, components, services, hooks, constants
+- Environment-based config
+- Error handling & loading states
+
+EXTRA FEATURES:
+- Wishlist / Favorite professionals
+- Share profile
+- Skeleton loaders
+- Pull-to-refresh
+- Offline handling (basic)
+- Smooth micro-interactions
+
+OUTPUT EXPECTATION:
+- Complete React Native project code
+- All screens implemented
+- Fully functional navigation
+- Ready to run on Android & iOS
+- Professional UI/UX matching the provided images
+- Scalable architecture suitable for production
+Attachment
+Attachment
+CREAO Loading
